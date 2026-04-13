@@ -1,0 +1,33 @@
+import { z } from 'zod';
+
+export const OrganizationSchema = z.object({
+  slug: z.string().min(3).regex(/^[a-z0-9-]+$/, 'slug must be kebab-case'),
+  name: z.string().min(3),
+  short_name: z.string().nullable(),
+  organization_type: z.enum([
+    'political_party',
+    'parliamentary_group',
+    'government_ministry',
+    'parliamentary_committee',
+    'regulator',
+    'sectoral_association',
+    'court',
+    'municipality',
+    'parish',
+    'public_institute',
+    'state_company',
+    'foundation',
+    'other',
+  ]),
+  description: z.string().max(500).nullable(),
+  founded_year: z.number().int().nullable(),
+  dissolved_year: z.number().int().nullable(),
+  parent_organization_slug: z.string().nullable(),
+  official_url: z.string().url().nullable(),
+  wikipedia_url: z.string().url().nullable(),
+  wikidata_id: z.string().regex(/^Q\d+$/).nullable(),
+  evidence_url: z.string().url(),
+  evidence_date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'must be YYYY-MM-DD'),
+  data_source: z.string(),
+  scraper_version: z.string(),
+});
