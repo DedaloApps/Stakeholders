@@ -9,6 +9,7 @@
     "validate": "tsx src/cli/validate.ts",
     "export": "tsx src/cli/export.ts",
     "scrape:example": "tsx src/cli/scrape.ts example",
+    "scrape:government": "tsx src/cli/scrape.ts government",
     "validate:all": "tsx src/cli/validate.ts",
     "typecheck": "tsc --noEmit"
   },

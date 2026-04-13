@@ -6,6 +6,10 @@ const SCRAPERS: Record<string, () => Promise<void>> = {
     const { scrapeExample } = await import('../scrapers/_example/scrape_example.js');
     await scrapeExample();
   },
+  government: async () => {
+    const { scrapeGovernment } = await import('../scrapers/government/scrape_government.js');
+    await scrapeGovernment();
+  },
 };
 
 const program = new Command();
