@@ -9,12 +9,17 @@ Sources for each stakeholder category. To be filled as scrapers are created.
 - **Limitations**: TBD
 - **Update frequency**: After each election or major reshuffle
 
-## Government (governo.pt)
+## Government (multi-source) - IMPLEMENTED
 
-- **Primary**: https://www.portugal.gov.pt/pt/gc24/governo/composicao
-- **Secondary**: Wikidata, Wikipedia PT
-- **Limitations**: TBD
-- **Update frequency**: After government changes
+- **Primary (Layer 1)**: https://www.portugal.gov.pt/pt/gc25/governo/composicao — official composition
+- **Structured (Layer 2a)**: Wikidata SPARQL — Q-IDs, birth dates, images (only ~11 members)
+- **Encyclopedia (Layer 2b)**: https://pt.wikipedia.org/wiki/XXV_Governo_Constitucional_de_Portugal — full tables
+- **Enrichment (Layer 2c)**: Wikipedia individual pages — bios, birth places, photos
+- **Validation (Layer 3)**: publico.pt JSON API + eco.sapo.pt WP REST API — role confirmation
+- **Not accessible**: expresso.pt (WAF block), observador.pt (402 on all endpoints)
+- **Limitations**: Wikidata incomplete for SEs; Wikipedia SE table often lacks person names; press validation only for ministers
+- **Update frequency**: After government formation or reshuffles
+- **Coverage**: 1 PM + 18 ministers + 46 SEs = 65 people
 
 ## Political Parties
 
