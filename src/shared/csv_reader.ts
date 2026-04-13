@@ -3,8 +3,8 @@ import { parse } from 'csv-parse/sync';
 import { z } from 'zod';
 import type { ValidationResult } from './types.js';
 
-const BOOLEAN_FIELDS = new Set(['active', 'is_current']);
-const NULLABLE_NUMBER_FIELDS = new Set(['birth_year', 'founded_year', 'dissolved_year', 'strength']);
+const BOOLEAN_FIELDS = new Set(['active', 'is_current', 'has_contradictions']);
+const NULLABLE_NUMBER_FIELDS = new Set(['birth_year', 'founded_year', 'dissolved_year', 'strength', 'confirmed_by_count']);
 
 function coerceRow(row: Record<string, string>): Record<string, unknown> {
   const out: Record<string, unknown> = {};

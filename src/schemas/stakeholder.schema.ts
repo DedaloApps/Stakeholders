@@ -1,5 +1,15 @@
 import { z } from 'zod';
 
+export const SourceEntrySchema = z.object({
+  source_name: z.string(),
+  source_url: z.string().url(),
+  accessed_at: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'must be YYYY-MM-DD'),
+  fields_provided: z.array(z.string()),
+  confidence: z.enum(['high', 'medium', 'low']),
+});
+
+export type SourceEntry = z.infer<typeof SourceEntrySchema>;
+
 export const StakeholderSchema = z.object({
   slug: z.string().min(3).regex(/^[a-z0-9-]+$/, 'slug must be kebab-case'),
   full_name: z.string().min(3),
@@ -23,4 +33,10 @@ export const StakeholderSchema = z.object({
   notes: z.string().max(1000).nullable(),
   data_source: z.string(),
   scraper_version: z.string(),
+  // Multi-source fields (serialized as JSON string in CSV)
+  sources_json: z.string().nullable(),           // JSON array of SourceEntry
+  primary_source: z.string().nullable(),
+  confirmed_by_count: z.number().int().nullable(),
+  has_contradictions: z.boolean().default(false),
+  contradiction_notes: z.string().max(2000).nullable(),
 });
