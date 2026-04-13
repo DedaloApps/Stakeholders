@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-04-13T15:18:24.330Z",
+  "total_contradictions": 23,
+  "contradictions": [
+    {
+      "person_name": "Inês Domingos",
+      "person_slug": "ines-domingos",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretária de Estado dos Assuntos Europeus\", wikidata: \"Secretário de Estado dos Assuntos Europeus\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "José Maria Brandão de Brito",
+      "person_slug": "jose-maria-brandao-de-brito",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado Adjunto e do Orçamento\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Rui Armindo Freitas",
+      "person_slug": "rui-armindo-freitas",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado Adjunto da Presidência e Imigração\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Hélder Reis",
+      "person_slug": "helder-reis",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado do Planeamento e Desenvolvimento Regional\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Bernardo Correia",
+      "person_slug": "bernardo-correia",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado para a Digitalização\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Álvaro Castelo Branco",
+      "person_slug": "alvaro-castelo-branco",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado Adjunto e da Defesa Nacional\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Hugo Espírito Santo",
+      "person_slug": "hugo-espirito-santo",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado das Infraestruturas\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Gonçalo da Cunha Pires",
+      "person_slug": "goncalo-da-cunha-pires",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado Adjunto e da Justiça\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Paulo Simões Ribeiro",
+      "person_slug": "paulo-simoes-ribeiro",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado Adjunto e da Administração Interna\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Alexandre Homem Cristo",
+      "person_slug": "alexandre-homem-cristo",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado Adjunto e da Educação\", wikidata: \"Secretário de Estado Adjunto e da Educação\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Ana Povo",
+      "person_slug": "ana-povo",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretária de Estado da Saúde\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Adriano Rafael Moreira",
+      "person_slug": "adriano-rafael-moreira",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado Adjunto e do Trabalho\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Jean Barroca",
+      "person_slug": "jean-barroca",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado Adjunto e da Energia\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Carla Rodrigues",
+      "person_slug": "carla-rodrigues",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretária de Estado Adjunta da Juventude e da Igualdade\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Alberto Santos",
+      "person_slug": "alberto-santos",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikidata: \"Secretário de Estado da Cultura\"",
+      "source_b": "wikidata",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Salvador Malheiro",
+      "person_slug": "salvador-malheiro",
+      "field": "role",
+      "source_a": "portugal.gov.pt",
+      "value_a": "Role mismatch: portugal.gov.pt: \"Secretario/a de Estado\", wikipedia_pt: \"Secretário de Estado das Pescas e do Mar\"",
+      "source_b": "wikipedia_pt",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Luís Montenegro",
+      "person_slug": "luis-montenegro",
+      "field": "role",
+      "source_a": "wikipedia_pt",
+      "value_a": "Role mismatch: wikipedia_pt: \"Primeiro-Ministro da República Portuguesa (Artigo 183.º da Constituição Portuguesa)\", wikidata: \"Primeiro-Ministro de Portugal\"",
+      "source_b": "wikidata",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Luís Montenegro",
+      "person_slug": "luis-montenegro",
+      "field": "party",
+      "source_a": "wikipedia_pt",
+      "value_a": "Party mismatch:  vs Partido Social Democrata",
+      "source_b": "wikidata",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Paulo Rangel",
+      "person_slug": "paulo-rangel",
+      "field": "role",
+      "source_a": "wikipedia_pt",
+      "value_a": "Role mismatch: wikipedia_pt: \"Ministro de Estado e dos Negócios Estrangeiros\", wikidata: \"Ministro dos Negócios Estrangeiros\"",
+      "source_b": "wikidata",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Paulo Rangel",
+      "person_slug": "paulo-rangel",
+      "field": "party",
+      "source_a": "wikipedia_pt",
+      "value_a": "Party mismatch:  vs Partido Social Democrata",
+      "source_b": "wikidata",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Rita Júdice",
+      "person_slug": "rita-judice",
+      "field": "role",
+      "source_a": "wikipedia_pt",
+      "value_a": "Role mismatch: wikipedia_pt: \"Ministra da Justiça\", wikidata: \"Ministro da Justiça\"",
+      "source_b": "wikidata",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Maria do Rosário Palma Ramalho",
+      "person_slug": "maria-do-rosario-palma-ramalho",
+      "field": "role",
+      "source_a": "wikipedia_pt",
+      "value_a": "Role mismatch: wikipedia_pt: \"Ministra do Trabalho, Solidariedade e Segurança Social\", wikidata: \"Ministro do Trabalho, Solidariedade e Segurança Social\"",
+      "source_b": "wikidata",
+      "value_b": "",
+      "resolution": "pending_review"
+    },
+    {
+      "person_name": "Maria do Rosário Palma Ramalho",
+      "person_slug": "maria-do-rosario-palma-ramalho",
+      "field": "party",
+      "source_a": "wikipedia_pt",
+      "value_a": "Party mismatch:  vs político sem partido",
+      "source_b": "wikidata",
+      "value_b": "",
+      "resolution": "pending_review"
+    }
+  ]
+}

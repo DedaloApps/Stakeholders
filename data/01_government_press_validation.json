@@ -1,0 +1,351 @@
+{
+  "generated_at": "2026-04-13T15:18:24.332Z",
+  "total_validations": 38,
+  "confirmed": 9,
+  "found_but_unconfirmed": 29,
+  "not_found": 0,
+  "validations": [
+    {
+      "person_name": "Luís Montenegro",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Luís Montenegro",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/13/governo-aprova-estrutura-para-liderar-transformacao-digital-do-estado-e-garantir-investimento-publico-com-criterio/",
+      "found": true,
+      "snippet": "O Governo publicou esta segunda-feira o diploma que cria a Rede de Simplificação e Tecnologias do Estado, uma nova estrutura destinada a reforçar a coordenação entre organismos públicos e acelerar a transformação digital da Administração Pública. A Rede de Simplificação e Tecnologias do Estado tem c",
+      "confirms_role": true,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Paulo Rangel",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Paulo Rangel",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/08/entre-o-alivio-e-as-duvidas-o-que-precisa-de-saber-sobre-as-primeiras-horas-do-cessar-fogo-no-golfo/",
+      "found": true,
+      "snippet": "Após o anúncio de um cessar‑fogo de duas semanas no conflito no Médio Oriente feito por Donald Trump, e com Israel a aceitar os termos da trégua, o primeiro‑ministro israelita, Benjamin Netanyahu, afirmou esta quarta-feira que o país respeitará o acordo, mas que o cessar‑fogo de duas semanas não inc",
+      "confirms_role": true,
+      "article_date": "2026-04-08"
+    },
+    {
+      "person_name": "Joaquim Miranda Sarmento",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Joaquim Miranda Sarmento",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/10/inspetor-geral-de-financas-acumula-cargo-com-reforma-de-5-18759-euros/",
+      "found": true,
+      "snippet": "O inspetor-geral de Finanças, António Ferreira dos Santos, vai, a partir do próximo mês, acumular o cargo dirigente com uma pensão de velhice de 5.187,59 euros mensais brutos, segundo o aviso com a lista de aposentados da Administração Pública, publicado esta semana em Diário da República. Tendo já ",
+      "confirms_role": true,
+      "article_date": "2026-04-10"
+    },
+    {
+      "person_name": "António Leitão Amaro",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "António Leitão Amaro",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/13/sindicato-entrega-queixa-na-erc-sobre-novos-estatutos-da-lusa/",
+      "found": true,
+      "snippet": "O Sindicato dos Jornalistas (SJ) entregou esta segunda-feira à Entidade Reguladora para a Comunicação Social (ERC) uma queixa sobre os novos estatutos da Lusa, que diz colocar em causa a liberdade de imprensa. Na participação, a que a Lusa teve acesso, o sindicato alerta que os novos estatutos, com ",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Manuel Castro Almeida",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Manuel Castro Almeida",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/13/ex-chefe-da-casa-civil-de-cavaco-silva-lidera-grupo-de-trabalho-para-rever-lei-das-financas-locais/",
+      "found": true,
+      "snippet": "José Nunes Liberato, ex-chefe da Casa Civil durante a presidência de Cavaco Silva, vai presidir ao grupo de trabalho responsável pela revisão do Regime Financeiro das Autarquias Locais e Entidades Intermunicipais. Entre outros aspetos, a designada Lei das Finanças Locais determina os valores a entre",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Gonçalo Saraiva Matias",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Gonçalo Saraiva Matias",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/03/02/mau-tempo-governo-cria-plataforma-de-financiamento-coletivo-de-projetos/",
+      "found": true,
+      "snippet": "O Governo criou uma plataforma digital destinada ao financiamento coletivo de projetos com impacto nas áreas abrangidas pelo estado de calamidade, anunciou esta segunda-feira o Ministério da Reforma do Estado. A Plataforma Digital de Financiamento Colaborativo para a Reconstrução pretende mobilizar ",
+      "confirms_role": false,
+      "article_date": "2026-03-02"
+    },
+    {
+      "person_name": "Carlos Abreu Amorim",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Carlos Abreu Amorim",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/03/23/ps-acusa-abreu-amorim-de-queimar-as-pontes-todas-na-solucao-para-o-constitucional/",
+      "found": true,
+      "snippet": "O PS acusou esta segunda-feira o ministro dos Assuntos Parlamentares de estar a queimar as pontes todas em vez de encontrar uma solução para a eleição de juízes para o Tribunal Constitucional, considerando que só piora a situação institucional . Em declarações à agência Lusa, o deputado do PS Pedro ",
+      "confirms_role": true,
+      "article_date": "2026-03-23"
+    },
+    {
+      "person_name": "Nuno Melo",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Nuno Melo",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/09/seguro-exige-ao-governo-mais-apoios-para-antigos-combatentes-esperam-ha-demasiado-tempo-por-respostas/",
+      "found": true,
+      "snippet": "No dia em António José Seguro completou um mês como Presidente da República, comprometeu-se a defender as causas dos antigos combatentes, que refutou serem “um caso de arquivo”, e pediu ao Governo que não os esqueça e que olhe com gratidão e reconhecimento para estas pessoas que serviram a pátria. A",
+      "confirms_role": false,
+      "article_date": "2026-04-09"
+    },
+    {
+      "person_name": "Miguel Pinto Luz",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Miguel Pinto Luz",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/09/cp-ganha-mais-autonomia-do-estado-e-resultados-deixam-de-contar-para-defice/",
+      "found": true,
+      "snippet": "A CP – Comboios de Portugal vai sair da esfera do Estado a nível financeiro. A empresa ferroviária anunciou esta quinta-feira que vai deixar de integrar o perímetro orçamental do Estado para passar a ser classificada como entidade de mercado para efeitos estatísticos, o que lhe cria maior autonomia ",
+      "confirms_role": false,
+      "article_date": "2026-04-09"
+    },
+    {
+      "person_name": "Rita Júdice",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Rita Júdice",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/03/27/novo-diretor-nacional-da-policia-judiciaria-devera-ser-conhecido-nos-proximos-dias/",
+      "found": true,
+      "snippet": "O nome do novo diretor nacional da Polícia Judiciária (PJ) deverá ser conhecido nos próximos dias, avançou esta sexta-feira o primeiro-ministro. Em declarações aos jornalistas depois da reunião do Conselho de Ministros, Luís Montenegro admitiu que a escolha do próximo diretor nacional da PJ não demo",
+      "confirms_role": true,
+      "article_date": "2026-03-27"
+    },
+    {
+      "person_name": "Maria Lúcia Amaral",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Maria Lúcia Amaral",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/03/19/ventura-acusa-governo-de-bloquear-consensos-e-pede-a-ps-que-perceba-que-ja-nao-manda-nisto-tudo/",
+      "found": true,
+      "snippet": "O líder do Chega, André Ventura, criticou duramente o impasse na nomeação de órgãos externos da Assembleia da República, designadamente para o Tribunal Constitucional, considerando “vergonhoso” que instituições permaneçam bloqueadas por falta de entendimento político. Após um encontro com o Presiden",
+      "confirms_role": false,
+      "article_date": "2026-03-19"
+    },
+    {
+      "person_name": "Fernando Alexandre",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Fernando Alexandre",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/01/podemos-ter-um-problema-avisa-ministro-sobre-atraso-nas-eleicoes-da-nova-de-lisboa/",
+      "found": true,
+      "snippet": "O ministro da Educação confirmou esta quarta-feira que a tutela enviou uma carta à ainda presidente do conselho geral da Universidade Nova de Lisboa sobre o atraso nas eleições para este órgão. Num debate setorial no Parlamento, Fernando Alexandre alertou que pode haver um problema complicado , vist",
+      "confirms_role": true,
+      "article_date": "2026-04-01"
+    },
+    {
+      "person_name": "Ana Paula Martins",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Ana Paula Martins",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/08/ministra-da-saude-alerta-para-eventual-aumento-do-preco-dos-medicamentos/",
+      "found": true,
+      "snippet": "A ministra da Saúde disse esta quarta-feira não haver ainda razão para uma preocupação maior relativamente a uma eventual subida do preço dos medicamentos devido à conjuntura internacional, mas admitiu que o país tem de estar preparado. Para já não temos ainda uma razão para uma preocupação maior, m",
+      "confirms_role": true,
+      "article_date": "2026-04-08"
+    },
+    {
+      "person_name": "Maria do Rosário Palma Ramalho",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Maria do Rosário Palma Ramalho",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/13/o-que-esta-a-impedir-acordo-em-torno-da-nova-lei-do-trabalho/",
+      "found": true,
+      "snippet": "Reduzido. Foi esse o adjetivo utilizado pela UGT para descrever o avanço nas questões que esta estrutura sindical considera centrais na reforma da lei do trabalho, nomeadamente as regras da contratação a prazo, o banco de horas individual e os despedimentos. O Governo marcou, em reação, uma nova reu",
+      "confirms_role": true,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Maria da Graça Carvalho",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Maria da Graça Carvalho",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/11/governo-apoia-com-cerca-de-32-milhoes-do-prr-armazenamento-de-energia-e-gases-renovaveis/",
+      "found": true,
+      "snippet": "O Governo anunciou hoje um reforço de 20 milhões de euros no apoio a projetos de armazenamento de energia e de 11,9 milhões para hidrogénio e gases renováveis, no âmbito da revisão do Plano de Recuperação e Resiliência (PRR). No caso do armazenamento, a dotação do investimento dedicado à flexibilida",
+      "confirms_role": false,
+      "article_date": "2026-04-11"
+    },
+    {
+      "person_name": "Margarida Balseiro Lopes",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Margarida Balseiro Lopes",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/10/decisao-sobre-futuro-das-salas-de-cinema-vai-envolver-autarquias-e-responsaveis-do-setor/",
+      "found": true,
+      "snippet": "Os municípios e organismos com responsabilidades na área do cinema vão passar a ser envolvidos na avaliação do impacto cultural que a desafetação das salas de cinema tem nos territórios em causa, anunciou hoje a tutela, em comunicado. O destino das salas de cinema não pode ser decidido sem a pondera",
+      "confirms_role": false,
+      "article_date": "2026-04-10"
+    },
+    {
+      "person_name": "José Manuel Fernandes",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "José Manuel Fernandes",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/10/governo-estuda-apoios-face-a-escalada-do-preco-dos-fertilizantes/",
+      "found": true,
+      "snippet": "O Governo está a avaliar a atribuição de apoios aos agricultores para fazer face à escalada do preço dos fertilizantes, provocada pelo conflito no Médio Oriente, revelou esta sexta-feira o ministro da Agricultura e Mar. À margem de uma visita às obras do Circuito Hidráulico e Blocos de Rega de Regue",
+      "confirms_role": true,
+      "article_date": "2026-04-10"
+    },
+    {
+      "person_name": "Dalila Rodrigues",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Dalila Rodrigues",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2025/11/11/oe2026-ps-chega-e-il-propoem-reducao-de-iva-de-obras-de-arte-para-6/",
+      "found": true,
+      "snippet": "O PS, o Chega e a Iniciativa Liberal (IL) propõem, no âmbito da discussão na especialidade da proposta do Orçamento do Estado para 2026, a redução da taxa de IVA de transações de obras de arte de 23% para 6%. As propostas dos três grupos parlamentares estão entre os mais de dois milhares de proposta",
+      "confirms_role": false,
+      "article_date": "2025-11-11"
+    },
+    {
+      "person_name": "Pedro Duarte",
+      "source_name": "publico.pt",
+      "source_url": "https://www.publico.pt/2026/04/13/opiniao/editorial/orban-fim-homem-inevitavel-2171051",
+      "found": true,
+      "snippet": "É importante desmontar a ideia de que os iliberais são eternos e de que o poder não pode ser recuperado quando o Estado foi integralmente capturado por um homem. Com Orbán, morreu esta fantasia.",
+      "confirms_role": false,
+      "article_date": "2026-04-13"
+    },
+    {
+      "person_name": "Pedro Duarte",
+      "source_name": "eco.sapo.pt",
+      "source_url": "https://eco.sapo.pt/2026/04/07/psd-chega-e-ps-avancam-com-listas-distintas-para-o-conselho-de-estado/",
+      "found": true,
+      "snippet": "Ao contrário da anterior legislatura, não vai haver uma lista única para a eleição dos cinco membros, indicados pelo Parlamento, para o Conselho de Estado, o órgão de consulta do Presidente da República. Desta vez, PSD e PS não chegaram a acordo e vão avançar com listas distintas. O PSD alcançou um ",
+      "confirms_role": false,
+      "article_date": "2026-04-07"
+    }
+  ]
+}

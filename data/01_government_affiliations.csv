@@ -1,0 +1,51 @@
+stakeholder_slug,organization_slug,role,affiliation_type,start_date,end_date,is_current,evidence_url,data_source
+ines-domingos,negocios-estrangeiros,Secretario/a de Estado,secretary_of_state,2024-04-05,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/negocios-estrangeiros/secretarios-de-estado,portugal.gov.pt
+ines-domingos,partido-social-democrata,Membro,member,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/negocios-estrangeiros/secretarios-de-estado,portugal.gov.pt
+ana-isabel-xavier,negocios-estrangeiros,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/negocios-estrangeiros/secretarios-de-estado,portugal.gov.pt
+emidio-sousa,negocios-estrangeiros,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/negocios-estrangeiros/secretarios-de-estado,portugal.gov.pt
+jose-maria-brandao-de-brito,financas,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/financas/secretarios-de-estado,portugal.gov.pt
+claudia-reis-duarte,financas,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/financas/secretarios-de-estado,portugal.gov.pt
+joao-silva-lopes,financas,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/financas/secretarios-de-estado,portugal.gov.pt
+marisa-garrido,financas,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/financas/secretarios-de-estado,portugal.gov.pt
+rui-armindo-freitas,presidencia,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/presidencia/secretarios-de-estado,portugal.gov.pt
+tiago-macieirinha,presidencia,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/presidencia/secretarios-de-estado,portugal.gov.pt
+joao-valle-e-azevedo,presidencia,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/presidencia/secretarios-de-estado,portugal.gov.pt
+helder-reis,economia-e-coesao-territorial,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/economia-e-coesao-territorial/secretarios-de-estado,portugal.gov.pt
+joao-rui-ferreira,economia-e-coesao-territorial,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/economia-e-coesao-territorial/secretarios-de-estado,portugal.gov.pt
+silverio-regalado,economia-e-coesao-territorial,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/economia-e-coesao-territorial/secretarios-de-estado,portugal.gov.pt
+pedro-machado,economia-e-coesao-territorial,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/economia-e-coesao-territorial/secretarios-de-estado,portugal.gov.pt
+bernardo-correia,reforma-do-estado,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/reforma-do-estado/secretarios-de-estado,portugal.gov.pt
+paulo-magro-da-luz,reforma-do-estado,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/reforma-do-estado/secretarios-de-estado,portugal.gov.pt
+alvaro-castelo-branco,defesa-nacional,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/defesa-nacional/secretarios-de-estado,portugal.gov.pt
+nuno-pinheiro-torres,defesa-nacional,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/defesa-nacional/secretarios-de-estado,portugal.gov.pt
+hugo-espirito-santo,infraestruturas-e-habitacao,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/infraestruturas-e-habitacao/secretarios-de-estado,portugal.gov.pt
+cristina-pinto-dias,infraestruturas-e-habitacao,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/infraestruturas-e-habitacao/secretarios-de-estado,portugal.gov.pt
+patricia-goncalves-costa,infraestruturas-e-habitacao,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/infraestruturas-e-habitacao/secretarios-de-estado,portugal.gov.pt
+goncalo-da-cunha-pires,justica,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/justica/secretarios-de-estado,portugal.gov.pt
+ana-luisa-machado,justica,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/justica/secretarios-de-estado,portugal.gov.pt
+paulo-simoes-ribeiro,administracao-interna,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/administracao-interna/secretarios-de-estado,portugal.gov.pt
+telmo-correia,administracao-interna,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/administracao-interna/secretarios-de-estado,portugal.gov.pt
+rui-rocha,administracao-interna,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/administracao-interna/secretarios-de-estado,portugal.gov.pt
+alexandre-homem-cristo,educacao-ciencia-e-inovacao,Secretario/a de Estado,secretary_of_state,2024-04-05,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/educacao-ciencia-e-inovacao/secretarios-de-estado,portugal.gov.pt
+maria-luisa-oliveira,educacao-ciencia-e-inovacao,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/educacao-ciencia-e-inovacao/secretarios-de-estado,portugal.gov.pt
+helena-canhao,educacao-ciencia-e-inovacao,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/educacao-ciencia-e-inovacao/secretarios-de-estado,portugal.gov.pt
+claudia-sarrico,educacao-ciencia-e-inovacao,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/educacao-ciencia-e-inovacao/secretarios-de-estado,portugal.gov.pt
+gestao-da-saude,saude,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/saude/secretarios-de-estado,portugal.gov.pt
+ana-povo,saude,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/saude/secretarios-de-estado,portugal.gov.pt
+francisco-rocha-goncalves,saude,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/saude/secretarios-de-estado,portugal.gov.pt
+adriano-rafael-moreira,trabalho-solidariedade-e-seguranca-social,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/trabalho-solidariedade-e-seguranca-social/secretarios-de-estado,portugal.gov.pt
+susana-filipa-lima,trabalho-solidariedade-e-seguranca-social,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/trabalho-solidariedade-e-seguranca-social/secretarios-de-estado,portugal.gov.pt
+clara-marques-mendes,trabalho-solidariedade-e-seguranca-social,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/trabalho-solidariedade-e-seguranca-social/secretarios-de-estado,portugal.gov.pt
+jean-barroca,ambiente-e-energia,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/ambiente-e-energia/secretarios-de-estado,portugal.gov.pt
+joao-manuel-esteves,ambiente-e-energia,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/ambiente-e-energia/secretarios-de-estado,portugal.gov.pt
+carla-rodrigues,cultura-juventude-e-desporto,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/cultura-juventude-e-desporto/secretarios-de-estado,portugal.gov.pt
+alberto-santos,cultura-juventude-e-desporto,Secretario/a de Estado,secretary_of_state,2025-02-13,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/cultura-juventude-e-desporto/secretarios-de-estado,portugal.gov.pt
+alberto-santos,partido-social-democrata,Membro,member,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/cultura-juventude-e-desporto/secretarios-de-estado,portugal.gov.pt
+pedro-dias,cultura-juventude-e-desporto,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/cultura-juventude-e-desporto/secretarios-de-estado,portugal.gov.pt
+salvador-malheiro,agricultura-e-mar,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/agricultura-e-mar/secretarios-de-estado,portugal.gov.pt
+joao-moura,agricultura-e-mar,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/agricultura-e-mar/secretarios-de-estado,portugal.gov.pt
+rui-ladeira,agricultura-e-mar,Secretario/a de Estado,secretary_of_state,,,true,https://www.portugal.gov.pt/pt/gc25/area-de-governo/agricultura-e-mar/secretarios-de-estado,portugal.gov.pt
+luis-montenegro,partido-social-democrata,Membro,member,,,true,https://www.wikidata.org/wiki/Q11764394,wikidata
+paulo-rangel,partido-social-democrata,Membro,member,,,true,https://www.wikidata.org/wiki/Q10346767,wikidata
+maria-do-rosario-palma-ramalho,politico-sem-partido,Membro,member,,,true,https://www.wikidata.org/wiki/Q125304729,wikidata
+pedro-duarte,partido-social-democrata,Membro,member,,,true,https://www.wikidata.org/wiki/Q10347430,wikidata

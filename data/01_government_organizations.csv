@@ -1,0 +1,19 @@
+slug,name,short_name,organization_type,description,founded_year,dissolved_year,parent_organization_slug,official_url,wikipedia_url,wikidata_id,evidence_url,evidence_date,data_source,scraper_version
+presidencia-conselho-ministros,Presidencia do Conselho de Ministros,PCM,government_ministry,Orgao central do Governo de Portugal (XXV Governo Constitucional),2025,,,https://www.portugal.gov.pt/pt/gc25,https://pt.wikipedia.org/wiki/XXV_Governo_Constitucional_de_Portugal,Q134130064,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+negocios-estrangeiros,Negócios Estrangeiros,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+financas,Finanças,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+presidencia,Presidência,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+economia-e-coesao-territorial,Economia e Coesão Territorial,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+reforma-do-estado,Reforma do Estado,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+defesa-nacional,Defesa Nacional,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+infraestruturas-e-habitacao,Infraestruturas e Habitação,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+justica,Justiça,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+administracao-interna,Administração Interna,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+educacao-ciencia-e-inovacao,"Educação, Ciência e Inovação",,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+saude,Saúde,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+trabalho-solidariedade-e-seguranca-social,"Trabalho, Solidariedade e Segurança Social",,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+ambiente-e-energia,Ambiente e Energia,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+cultura-juventude-e-desporto,"Cultura, Juventude e Desporto",,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+agricultura-e-mar,Agricultura e Mar,,government_ministry,,,,presidencia-conselho-ministros,,,,https://www.portugal.gov.pt/pt/gc25/governo/composicao,2026-04-13,portugal.gov.pt,0.1.0
+partido-social-democrata,Partido Social Democrata,,political_party,,,,,,,,https://pt.wikipedia.org/wiki/XXV_Governo_Constitucional_de_Portugal,2026-04-13,wikipedia_pt,0.1.0
+politico-sem-partido,político sem partido,,political_party,,,,,,,,https://pt.wikipedia.org/wiki/XXV_Governo_Constitucional_de_Portugal,2026-04-13,wikipedia_pt,0.1.0
