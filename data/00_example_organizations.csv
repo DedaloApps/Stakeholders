@@ -1,0 +1,4 @@
+slug,name,short_name,organization_type,description,founded_year,dissolved_year,parent_organization_slug,official_url,wikipedia_url,wikidata_id,evidence_url,evidence_date,data_source,scraper_version
+partido-exemplo,Partido Exemplo,PE,political_party,Partido ficticio para teste do pipeline,2000,,,,,,https://github.com/DedaloApps/Stakeholders,2026-04-13,example_dummy,0.1.0
+assembleia-republica,Assembleia da Republica,AR,parliamentary_group,Parlamento portugues (dados fictcios),1976,,,https://www.parlamento.pt,,,https://github.com/DedaloApps/Stakeholders,2026-04-13,example_dummy,0.1.0
+comissao-saude,Comissao de Saude,,parliamentary_committee,Comissao parlamentar de saude (ficticia),,,assembleia-republica,,,,https://github.com/DedaloApps/Stakeholders,2026-04-13,example_dummy,0.1.0

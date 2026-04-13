@@ -1,0 +1,7 @@
+stakeholder_slug,organization_slug,role,affiliation_type,start_date,end_date,is_current,evidence_url,data_source
+maria-silva,assembleia-republica,Deputada,parliamentarian,2019-10-25,,true,https://github.com/DedaloApps/Stakeholders,example_dummy
+joao-costa,assembleia-republica,Deputado,parliamentarian,2015-11-01,,true,https://github.com/DedaloApps/Stakeholders,example_dummy
+ana-costa,comissao-saude,Presidente,committee_chair,2022-03-01,,true,https://github.com/DedaloApps/Stakeholders,example_dummy
+pedro-ferreira,assembleia-republica,Deputado,parliamentarian,2022-03-01,,true,https://github.com/DedaloApps/Stakeholders,example_dummy
+rita-mendes,assembleia-republica,Deputada,parliamentarian,2024-03-01,,true,https://github.com/DedaloApps/Stakeholders,example_dummy
+maria-silva,partido-exemplo,Membro,member,2005-01-01,,true,https://github.com/DedaloApps/Stakeholders,example_dummy

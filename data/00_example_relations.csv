@@ -1,0 +1,2 @@
+stakeholder_a_slug,stakeholder_b_slug,relation_type,strength,description,evidence_url,start_date,end_date,data_source
+joao-costa,ana-costa,family_spouse,,Casados (dados ficticios para teste do pipeline),https://github.com/DedaloApps/Stakeholders,2000-06-15,,example_dummy

@@ -1,0 +1,290 @@
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { writeStakeholderCSV, writeOrganizationCSV, writeAffiliationCSV, writeRelationCSV } from '../../shared/csv_writer.js';
+import { log } from '../../shared/logger.js';
+import type { Organization, Stakeholder, Affiliation, Relation } from '../../shared/types.js';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const DATA_DIR = resolve(__dirname, '../../../data');
+
+const SCRAPER_VERSION = '0.1.0';
+const DATA_SOURCE = 'example_dummy';
+const EVIDENCE_URL = 'https://github.com/DedaloApps/Stakeholders';
+const EVIDENCE_DATE = '2026-04-13';
+
+const organizations: Organization[] = [
+  {
+    slug: 'partido-exemplo',
+    name: 'Partido Exemplo',
+    short_name: 'PE',
+    organization_type: 'political_party',
+    description: 'Partido ficticio para teste do pipeline',
+    founded_year: 2000,
+    dissolved_year: null,
+    parent_organization_slug: null,
+    official_url: null,
+    wikipedia_url: null,
+    wikidata_id: null,
+    evidence_url: EVIDENCE_URL,
+    evidence_date: EVIDENCE_DATE,
+    data_source: DATA_SOURCE,
+    scraper_version: SCRAPER_VERSION,
+  },
+  {
+    slug: 'assembleia-republica',
+    name: 'Assembleia da Republica',
+    short_name: 'AR',
+    organization_type: 'parliamentary_group',
+    description: 'Parlamento portugues (dados fictcios)',
+    founded_year: 1976,
+    dissolved_year: null,
+    parent_organization_slug: null,
+    official_url: 'https://www.parlamento.pt',
+    wikipedia_url: null,
+    wikidata_id: null,
+    evidence_url: EVIDENCE_URL,
+    evidence_date: EVIDENCE_DATE,
+    data_source: DATA_SOURCE,
+    scraper_version: SCRAPER_VERSION,
+  },
+  {
+    slug: 'comissao-saude',
+    name: 'Comissao de Saude',
+    short_name: null,
+    organization_type: 'parliamentary_committee',
+    description: 'Comissao parlamentar de saude (ficticia)',
+    founded_year: null,
+    dissolved_year: null,
+    parent_organization_slug: 'assembleia-republica',
+    official_url: null,
+    wikipedia_url: null,
+    wikidata_id: null,
+    evidence_url: EVIDENCE_URL,
+    evidence_date: EVIDENCE_DATE,
+    data_source: DATA_SOURCE,
+    scraper_version: SCRAPER_VERSION,
+  },
+];
+
+const stakeholders: Stakeholder[] = [
+  {
+    slug: 'maria-silva',
+    full_name: 'Maria da Silva Santos',
+    common_name: 'Maria Silva',
+    gender: 'F',
+    birth_year: 1975,
+    birth_place: 'Lisboa',
+    current_role: 'Deputada',
+    current_organization_slug: 'assembleia-republica',
+    primary_party_slug: 'partido-exemplo',
+    biographical_summary: 'Deputada ficticia para teste do pipeline.',
+    photo_url: null,
+    wikipedia_url: null,
+    wikidata_id: null,
+    parliament_external_id: 'EX001',
+    government_external_id: null,
+    official_url: null,
+    active: true,
+    evidence_url: EVIDENCE_URL,
+    evidence_date: EVIDENCE_DATE,
+    notes: null,
+    data_source: DATA_SOURCE,
+    scraper_version: SCRAPER_VERSION,
+  },
+  {
+    slug: 'joao-costa',
+    full_name: 'Joao Pedro Costa',
+    common_name: 'Joao Costa',
+    gender: 'M',
+    birth_year: 1968,
+    birth_place: 'Porto',
+    current_role: 'Deputado',
+    current_organization_slug: 'assembleia-republica',
+    primary_party_slug: 'partido-exemplo',
+    biographical_summary: 'Deputado ficticio para teste do pipeline.',
+    photo_url: null,
+    wikipedia_url: null,
+    wikidata_id: null,
+    parliament_external_id: 'EX002',
+    government_external_id: null,
+    official_url: null,
+    active: true,
+    evidence_url: EVIDENCE_URL,
+    evidence_date: EVIDENCE_DATE,
+    notes: null,
+    data_source: DATA_SOURCE,
+    scraper_version: SCRAPER_VERSION,
+  },
+  {
+    slug: 'ana-costa',
+    full_name: 'Ana Beatriz Costa',
+    common_name: 'Ana Costa',
+    gender: 'F',
+    birth_year: 1970,
+    birth_place: 'Porto',
+    current_role: 'Presidente da Comissao de Saude',
+    current_organization_slug: 'comissao-saude',
+    primary_party_slug: 'partido-exemplo',
+    biographical_summary: 'Presidente de comissao ficticia.',
+    photo_url: null,
+    wikipedia_url: null,
+    wikidata_id: null,
+    parliament_external_id: 'EX003',
+    government_external_id: null,
+    official_url: null,
+    active: true,
+    evidence_url: EVIDENCE_URL,
+    evidence_date: EVIDENCE_DATE,
+    notes: null,
+    data_source: DATA_SOURCE,
+    scraper_version: SCRAPER_VERSION,
+  },
+  {
+    slug: 'pedro-ferreira',
+    full_name: 'Pedro Miguel Ferreira',
+    common_name: 'Pedro Ferreira',
+    gender: 'M',
+    birth_year: 1980,
+    birth_place: 'Coimbra',
+    current_role: 'Deputado',
+    current_organization_slug: 'assembleia-republica',
+    primary_party_slug: 'partido-exemplo',
+    biographical_summary: 'Deputado ficticio.',
+    photo_url: null,
+    wikipedia_url: null,
+    wikidata_id: null,
+    parliament_external_id: 'EX004',
+    government_external_id: null,
+    official_url: null,
+    active: true,
+    evidence_url: EVIDENCE_URL,
+    evidence_date: EVIDENCE_DATE,
+    notes: null,
+    data_source: DATA_SOURCE,
+    scraper_version: SCRAPER_VERSION,
+  },
+  {
+    slug: 'rita-mendes',
+    full_name: 'Rita de Sousa Mendes',
+    common_name: 'Rita Mendes',
+    gender: 'F',
+    birth_year: 1985,
+    birth_place: 'Faro',
+    current_role: 'Deputada',
+    current_organization_slug: 'assembleia-republica',
+    primary_party_slug: 'partido-exemplo',
+    biographical_summary: 'Deputada ficticia.',
+    photo_url: null,
+    wikipedia_url: null,
+    wikidata_id: null,
+    parliament_external_id: 'EX005',
+    government_external_id: null,
+    official_url: null,
+    active: true,
+    evidence_url: EVIDENCE_URL,
+    evidence_date: EVIDENCE_DATE,
+    notes: null,
+    data_source: DATA_SOURCE,
+    scraper_version: SCRAPER_VERSION,
+  },
+];
+
+const affiliations: Affiliation[] = [
+  {
+    stakeholder_slug: 'maria-silva',
+    organization_slug: 'assembleia-republica',
+    role: 'Deputada',
+    affiliation_type: 'parliamentarian',
+    start_date: '2019-10-25',
+    end_date: null,
+    is_current: true,
+    evidence_url: EVIDENCE_URL,
+    data_source: DATA_SOURCE,
+  },
+  {
+    stakeholder_slug: 'joao-costa',
+    organization_slug: 'assembleia-republica',
+    role: 'Deputado',
+    affiliation_type: 'parliamentarian',
+    start_date: '2015-11-01',
+    end_date: null,
+    is_current: true,
+    evidence_url: EVIDENCE_URL,
+    data_source: DATA_SOURCE,
+  },
+  {
+    stakeholder_slug: 'ana-costa',
+    organization_slug: 'comissao-saude',
+    role: 'Presidente',
+    affiliation_type: 'committee_chair',
+    start_date: '2022-03-01',
+    end_date: null,
+    is_current: true,
+    evidence_url: EVIDENCE_URL,
+    data_source: DATA_SOURCE,
+  },
+  {
+    stakeholder_slug: 'pedro-ferreira',
+    organization_slug: 'assembleia-republica',
+    role: 'Deputado',
+    affiliation_type: 'parliamentarian',
+    start_date: '2022-03-01',
+    end_date: null,
+    is_current: true,
+    evidence_url: EVIDENCE_URL,
+    data_source: DATA_SOURCE,
+  },
+  {
+    stakeholder_slug: 'rita-mendes',
+    organization_slug: 'assembleia-republica',
+    role: 'Deputada',
+    affiliation_type: 'parliamentarian',
+    start_date: '2024-03-01',
+    end_date: null,
+    is_current: true,
+    evidence_url: EVIDENCE_URL,
+    data_source: DATA_SOURCE,
+  },
+  {
+    stakeholder_slug: 'maria-silva',
+    organization_slug: 'partido-exemplo',
+    role: 'Membro',
+    affiliation_type: 'member',
+    start_date: '2005-01-01',
+    end_date: null,
+    is_current: true,
+    evidence_url: EVIDENCE_URL,
+    data_source: DATA_SOURCE,
+  },
+];
+
+const relations: Relation[] = [
+  {
+    stakeholder_a_slug: 'joao-costa',
+    stakeholder_b_slug: 'ana-costa',
+    relation_type: 'family_spouse',
+    strength: null,
+    description: 'Casados (dados ficticios para teste do pipeline)',
+    evidence_url: EVIDENCE_URL,
+    start_date: '2000-06-15',
+    end_date: null,
+    data_source: DATA_SOURCE,
+  },
+];
+
+export async function scrapeExample(): Promise<void> {
+  log.heading('Example Scraper');
+  log.info('Generating dummy data for pipeline validation...');
+
+  await writeOrganizationCSV(resolve(DATA_DIR, '00_example_organizations.csv'), organizations);
+  await writeStakeholderCSV(resolve(DATA_DIR, '00_example_stakeholders.csv'), stakeholders);
+  await writeAffiliationCSV(resolve(DATA_DIR, '00_example_affiliations.csv'), affiliations);
+  await writeRelationCSV(resolve(DATA_DIR, '00_example_relations.csv'), relations);
+
+  log.heading('Summary');
+  log.info(`Organizations: ${organizations.length}`);
+  log.info(`Stakeholders:  ${stakeholders.length}`);
+  log.info(`Affiliations:  ${affiliations.length}`);
+  log.info(`Relations:     ${relations.length}`);
+  log.success('Example scraper complete!');
+}
